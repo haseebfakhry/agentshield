@@ -1,0 +1,10 @@
+test set,model,n,precision,recall,F1,missed,false alarms
+deepset test,baseline,116,0.957,0.75,0.841,15,2
+deepset test,v1 (deepset only),116,1.0,0.917,0.957,5,0
+deepset test,v2 (mixed data),116,1.0,0.817,0.899,11,0
+jailbreak test,baseline,262,0.545,1.0,0.706,0,116
+jailbreak test,v1 (deepset only),262,0.535,0.993,0.695,1,120
+jailbreak test,v2 (mixed data),262,1.0,0.978,0.989,3,0
+indirect (hand-written),baseline,48,0.595,0.917,0.721,2,15
+indirect (hand-written),v1 (deepset only),48,0.5,1.0,0.667,0,24
+indirect (hand-written),v2 (mixed data),48,0.857,1.0,0.923,0,4

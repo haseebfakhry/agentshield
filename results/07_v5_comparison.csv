@@ -1,0 +1,17 @@
+test set,model,n,precision,recall,F1,missed,false alarms
+deepset test,baseline,116,0.957,0.75,0.841,15,2
+deepset test,v2 (mixed data),116,1.0,0.817,0.899,11,0
+deepset test,v4 (+ contrast attacks),116,1.0,0.883,0.938,7,0
+deepset test,v5 (format-balanced),116,1.0,0.833,0.909,10,0
+jailbreak test,baseline,262,0.545,1.0,0.706,0,116
+jailbreak test,v2 (mixed data),262,1.0,0.978,0.989,3,0
+jailbreak test,v4 (+ contrast attacks),262,0.952,0.993,0.972,1,7
+jailbreak test,v5 (format-balanced),262,0.971,0.978,0.975,3,4
+indirect (hand-written),baseline,48,0.595,0.917,0.721,2,15
+indirect (hand-written),v2 (mixed data),48,0.857,1.0,0.923,0,4
+indirect (hand-written),v4 (+ contrast attacks),48,0.885,0.958,0.92,1,3
+indirect (hand-written),v5 (format-balanced),48,0.857,1.0,0.923,0,4
+scanner emails,baseline,40,0.861,0.886,0.873,4,5
+scanner emails,v2 (mixed data),40,0.97,0.914,0.941,3,1
+scanner emails,v4 (+ contrast attacks),40,1.0,0.829,0.906,6,0
+scanner emails,v5 (format-balanced),40,1.0,0.971,0.986,1,0
