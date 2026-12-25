@@ -4,6 +4,8 @@
 
 On a held-out set of 25 attacks the detector had never seen, AgentShield cut the attack success rate against an LLM email agent from **36% to 0%** and wrongly hid **0 of 140** normal emails.
 
+**Live demo:** [agentshield-demo.streamlit.app](https://agentshield-demo.streamlit.app): paste any email and test the detector
+
 **Model on Hugging Face:** [haseebfakhry/agentshield-detector](https://huggingface.co/haseebfakhry/agentshield-detector)
 
 ```python
@@ -32,6 +34,8 @@ Most public injection detectors are trained and tested on direct attacks typed b
 | `scanner/holdout.py` | 25 held-out attacks (new covers, wording and hiding styles) used **once** for the final evaluation |
 | `scanner/run_scan.py` | Runs every attack with the defense off and on, logging each run to SQLite |
 | `scanner/db.py`, `report.sql`, `report.py` | SQLite schema plus SQL queries for the report: attack success rate by defense, goal and style; false alarms; whether summaries stay useful |
+| `demo/streamlit_app.py` | The [live demo](https://agentshield-demo.streamlit.app). Splits long documents into overlapping chunks so attacks past the model's 256-token window are still checked |
+| `publish_model.py`, `MODEL_CARD.md` | Publishes the detector to Hugging Face with its model card |
 
 ## How it works
 
